@@ -50,4 +50,4 @@ graph TD
 
 -----
 
-[⬅️ Voltar para o Índice Principal](https://www.google.com/search?q=../00%2520-%2520MOC%2520\(%C3%8Dndice%2520Principal\).md)
+[⬅️ Voltar para o Índice Principal](<../00 - MOC (Índice Principal).md>)
