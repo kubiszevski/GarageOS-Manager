@@ -1,0 +1,29 @@
+# --- Ambiente e Python ---
+venv/
+env/
+__pycache__/
+*.pyc
+
+# --- Configurações Locais ---
+.obsidian/
+.vscode/
+
+# --- Banco de Dados (Privacidade de Dados) ---
+*.db
+ims.db
+
+# --- Arquivos de Saída e Documentos ---
+OS_PDFs/
+OS_Loose_Auto_Eletrica/
+Backups/
+Backups_Auto_Eletrica/
+*.pdf
+
+# --- Compilação e Build ---
+build/
+dist/
+*.spec
+*.exe
+
+# --- Outros ---
+READMEv1.md
